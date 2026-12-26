@@ -17,7 +17,7 @@ env:
   # See CI Caches in .agents/commands.md.
   BRANCH_CACHE: ${{ !startsWith(github.ref, 'refs/tags/') }}
   FLUTTER_VERSION: '3.47.6'
-  GO_VERSION: '1.27.1'
+  GO_VERSION: '1.27.5'
   NDK_VERSION: r28c
 
 jobs:
@@ -440,8 +440,8 @@ jobs:
       - name: Fetch CA certificates
         shell: bash
         env:
-          CA_BUNDLE: cacert-2026-09-25.pem
-          CA_BUNDLE_SHA256: a41b5d356aea97a529fe27e0f7316d2f9d946d75927476cf9cf1b90637d00505
+          CA_BUNDLE: cacert-2026-12-03.pem
+          CA_BUNDLE_SHA256: e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12
         run: |
           bundle=core/Clash.Meta/component/ca/ca-certificates.crt
           curl -fsSL --retry 3 -o "$bundle" "https://curl.se/ca/$CA_BUNDLE"
