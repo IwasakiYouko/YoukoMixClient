@@ -2,6 +2,24 @@
   "schemaVersion": 2,
   "versions": [
     {
+      "version": "1.4.0",
+      "tag": "v1.4.0",
+      "date": "2026-12-26",
+      "prerelease": false,
+      "groups": [
+        {
+          "type": "feat",
+          "entries": [
+            {
+              "id": "c117ccc",
+              "scope": "l10n",
+              "text": "Add Traditional Chinese and default unmatched system locales to zh_CN"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "version": "1.3.0",
       "tag": "v1.3.0",
       "date": "2026-11-18",

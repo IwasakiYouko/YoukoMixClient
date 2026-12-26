@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4.0 (2026-12-26)
+
+**Features**
+
+- **l10n** Add Traditional Chinese and default unmatched system locales to zh_CN (c117ccc)
+
 ## v1.3.0 (2026-11-18)
 
 **Features**
